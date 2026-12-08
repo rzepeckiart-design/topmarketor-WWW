@@ -1,0 +1,6 @@
+{
+  "name": "Topmarketor",
+  "description": "Poprawa zdjęć produktowych z telefonu i opisy sprzedażowe na Allegro, OLX i do sklepów internetowych.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
