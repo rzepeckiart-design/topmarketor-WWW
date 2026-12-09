@@ -290,7 +290,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#zamow">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            Wyślij 1 zdjęcie do wyceny
+            Wyślij 1 zdjęcie — darmowa próbka
           </a>
           <a class="btn btn-ghost" href="#cennik">Zobacz cennik — od 12 zł</a>
         </div>
@@ -490,7 +490,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       <div class="sec-head">
         <p class="sec-tag">Usługi</p>
         <h2>Dwie rzeczy, jeden cel: sprzedaż</h2>
-        <p>Możesz zamówić samą poprawę zdjęć, sam opis albo komplet — zdjęcie i opis w jednej cenie za produkt.</p>
+        <p>Wybierz, czego potrzebujesz: <b>zdjęcie + tytuł + opis 12–25 zł</b>, <b>sam opis 15 zł</b> albo <b>samo zdjęcie 15 zł</b> za produkt.</p>
       </div>
       <div class="svc-grid">
         <article class="svc svc-photo">
@@ -554,8 +554,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tytuł + opis sprzedażowy</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Podgląd próbki przed płatnością</li>
           </ul>
-          <a class="btn btn-ghost tier-cta" href="#zamow" data-select-qty="1">Wybieram Start (25 zł)</a>
-          <a class="btn btn-primary tier-cta" href="https://buy.stripe.com/cNi28rep62UX2m6cpnfw401" target="_blank" rel="noopener">Zapłać ustaloną kwotę BLIK / kartą</a>
+          <a class="btn btn-primary tier-cta" href="#zamow" data-select-qty="1">Zacznij od darmowej próbki</a>
         </div>
         <div class="tier hot">
           <span class="flag">DLA SKLEPÓW I WIĘKSZYCH OFERT</span>
@@ -585,7 +584,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       <div class="pricing-clarify">
         <div><b>Co wchodzi w 1 produkt?</b>1 zdjęcie główne po obróbce + gotowy tytuł i opis sprzedażowy do wklejenia na Allegro, OLX lub do sklepu.</div>
         <div><b>Więcej ujęć lub sama usługa?</b>Dodatkowe zdjęcie tego samego produktu +8 zł, samo zdjęcie bez opisu 15 zł, sam opis bez zdjęcia 15 zł. Trudniejsze projekty wyceniam indywidualnie.</div>
-        <div><b>Płatność bez ryzyka</b>Jedna darmowa próbka na klienta: wysyłam podgląd ze znakiem wodnym i fragment opisu. Płacisz dopiero, gdy zaakceptujesz efekt — pełne pliki i cały opis wysyłam po płatności. Płatność BLIK, kartą lub Apple Pay przez Stripe. Potrzebujesz faktury VAT? Napisz do nas.</div>
+        <div><b>Płatność bez ryzyka</b>Jedna darmowa próbka na klienta: wysyłam podgląd ze znakiem wodnym i fragment opisu. Płacisz dopiero, gdy zaakceptujesz efekt — pełne pliki i cały opis wysyłam po płatności. Płatność BLIK, kartą lub Apple Pay przez Stripe. Potrzebujesz faktury VAT? Napisz do nas. <a href="https://buy.stripe.com/cNi28rep62UX2m6cpnfw401" target="_blank" rel="noopener"><b>Masz już zaakceptowaną próbkę? Zapłać ustaloną kwotę BLIK / kartą</b></a>.</div>
       </div>
 
       <div class="calc">
@@ -593,18 +592,18 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         <p class="sub">Przesuń suwak i zobacz cenę od razu — bez wysyłania zapytań i czekania na wycenę.</p>
         <div class="calc-row">
           <div>
-            <div class="calc-qty"><output id="calcQty">10</output><span>produktów w zleceniu</span></div>
-            <input type="range" id="calcRange" min="1" max="100" value="10" aria-label="Liczba produktów w zleceniu">
+            <div class="calc-qty"><output id="calcQty">1</output><span>produktów w zleceniu</span></div>
+            <input type="range" id="calcRange" min="1" max="100" value="1" aria-label="Liczba produktów w zleceniu">
             <p class="sub">Potrzebujesz więcej niż 100? Napisz — wycenimy indywidualnie.</p>
           </div>
           <div class="calc-out">
-            <div class="row"><span>Cena za produkt</span><b id="calcPer">18 zł</b></div>
-            <div class="row"><span>Pakiet</span><b id="calcTier">10–49 produktów</b></div>
-            <div class="total"><span>Razem</span><b id="calcTotal">180 zł</b></div>
-            <p class="save" id="calcSave">Oszczędzasz 70 zł względem ceny za pojedyncze produkty</p>
+            <div class="row"><span>Cena za produkt</span><b id="calcPer">25 zł</b></div>
+            <div class="row"><span>Pakiet</span><b id="calcTier">1–9 produktów</b></div>
+            <div class="total"><span>Razem</span><b id="calcTotal">25 zł</b></div>
+            <p class="save" id="calcSave">Przesuń suwak, aby zobaczyć rabat przy większej liczbie produktów</p>
           </div>
         </div>
-        <div style="margin-top:20px"><a class="btn btn-primary" href="#zamow" id="calcCta">Zamów 10 produktów za 180 zł</a></div>
+        <div style="margin-top:20px"><a class="btn btn-primary" href="#zamow" id="calcCta">Wyślij zapytanie na 1 produkt (25 zł)</a></div>
       </div>
     </div>
   </section>
@@ -649,7 +648,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         </details>
         <details>
           <summary>Jak wygląda płatność i rozliczenie?</summary>
-          <div class="ans">Szczegóły płatności oraz dokumentu rozliczeniowego potwierdzającego usługę ustalamy z góry przed startem prac — jasno i bez niespodzianek, zarówno dla firm, jak i osób sprzedających prywatnie. Płacisz dopiero po akceptacji próbki.</div>
+          <div class="ans">Płacisz dopiero po akceptacji próbki. Wyślę Ci maila z dokładną kwotą i linkiem do płatności BLIK, kartą lub Apple Pay przez Stripe. Potrzebujesz faktury VAT? Napisz do mnie przed płatnością.</div>
         </details>
         <details>
           <summary>A jeśli efekt mi się nie spodoba?</summary>
@@ -711,7 +710,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             <input type="email" id="fEmail" required autocomplete="email" placeholder="twoj@mail.pl" aria-describedby="errEmail">
             <p class="field-err" id="errEmail">Podaj poprawny adres e-mail (np. jan@sklep.pl).</p>
           </div>
-          <div><label for="fPlatform">Gdzie sprzedajesz?</label>
+          <div><label for="fService">Co zamawiasz?</label> <select id="fService"> <option>Zdjęcie + tytuł + opis — 12–25 zł</option><option>Sam opis — 15 zł</option><option>Samo zdjęcie — 15 zł</option><option>Jeszcze nie wiem — doradź mi</option> </select> </div> <div><label for="fPlatform">Gdzie sprzedajesz?</label>
             <select id="fPlatform">
               <option>Allegro</option><option>OLX</option><option>Własny sklep internetowy</option><option>Instagram / TikTok</option><option>Kilka miejsc</option><option>Dopiero zaczynam</option>
             </select>
@@ -720,7 +719,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             <select id="fQty">
               <option value="1">1 (na próbę) — 25 zł</option>
               <option value="5">2–9 — 25 zł / szt.</option>
-              <option value="10" selected>10–49 — 18 zł / szt.</option>
+              <option value="10">10–49 — 18 zł / szt.</option>
               <option value="50">50 i więcej — 12 zł / szt.</option>
               <option value="0">Jeszcze nie wiem</option>
             </select>
@@ -941,7 +940,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       return;
     }
 
-    var platform=document.getElementById('fPlatform').value;
+    var service=document.getElementById('fService').value; var platform=document.getElementById('fPlatform').value;
     var qtySel=document.getElementById('fQty');
     var qtyTxt=qtySel.options[qtySel.selectedIndex].text;
     var msg=document.getElementById('fMsg').value.trim();
@@ -953,7 +952,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     var body='Dzień dobry,\n\nchcę zapytać o poprawę zdjęć i opisy produktów (z próbką na start).\n\n'
       + 'Imię / firma: ' + name + '\n'
       + 'Mój e-mail: ' + email + '\n'
-      + 'Gdzie sprzedaję: ' + platform + '\n'
+      + 'Zamawiam: ' + service + '\n' + 'Gdzie sprzedaję: ' + platform + '\n'
       + 'Liczba produktów: ' + qtyLine + '\n\n'
       + 'O moich produktach:\n' + (msg || '—') + '\n\n'
       + 'Zdjęcia produktów załączam do tej wiadomości.\n';
