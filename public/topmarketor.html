@@ -13,10 +13,10 @@
 <style>
 :root{
   --bg:#ffffff; --bg-soft:#f2f4f7; --bg-card:#ffffff;
-  --ink:#0f1a2e; --ink-2:#475467; --ink-3:#667085;
+  --ink:#111111; --ink-2:#475467; --ink-3:#667085;
   --line:#e4e7ec;
   --brand:#ff4d0d; --brand-dark:#d63d00; --brand-soft:#fff1eb;
-  --teal:#0e7a6d; --teal-soft:#e6f4f1;
+  --teal:#d63d00; --teal-soft:#fff1eb;
   --navy:#0b1526; --navy-2:#13223d;
   --gold:#b7791f;
   --radius:18px;
@@ -25,10 +25,10 @@
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#0b1220; --bg-soft:#101a2e; --bg-card:#121e36;
-    --ink:#f2f4f7; --ink-2:#c2cad6; --ink-3:#98a2b3;
+    --ink:#f2f4f7; --ink-2:#d6d3d1; --ink-3:#98a2b3;
     --line:#24314d;
     --brand:#ff6a2b; --brand-dark:#ff824d; --brand-soft:#2a1a12;
-    --teal:#2dd4bf; --teal-soft:#0f2a28;
+    --teal:#ff824d; --teal-soft:#0f2a28;
     --navy:#070d18; --navy-2:#0d1830;
     --shadow:0 12px 32px rgba(0,0,0,.45);
   }
@@ -48,7 +48,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"]):not([type="ra
 .btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn-ghost:hover{border-color:var(--ink)}
-.btn-white{background:#fff;color:#0f1a2e}
+.btn-white{background:#fff;color:#111111}
 .btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .btn svg{width:19px;height:19px;flex:none}
 
@@ -98,7 +98,7 @@ section{padding:56px 0}
 .ba-after-wrap{position:absolute;inset:0;width:100% !important;clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0);will-change:clip-path}
 .ba-after-wrap img{width:100%;height:100%;object-fit:cover}
 .ba-divider{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);transform:translateX(-50%);pointer-events:none;z-index:2}
-.ba-handle{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:#0f1a2e;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.3);pointer-events:none;z-index:2}
+.ba-handle{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:#111111;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.3);pointer-events:none;z-index:2}
 .ba-handle svg{width:22px;height:22px}
 .ba-tag{position:absolute;top:12px;font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:999px;color:#fff;z-index:3}
 .ba-tag.before{left:12px;background:rgba(15,26,46,.75)}
@@ -204,23 +204,23 @@ details[open] summary::after{content:"–"}
 details .ans{padding:0 20px 20px;color:var(--ink-2);font-size:15.5px}
 
 /* order */
-.order{background:var(--navy);color:#eef2f8}
+.order{background:var(--navy);color:#fafaf9}
 .order-grid{display:grid;gap:34px}
 @media(min-width:920px){.order-grid{grid-template-columns:.9fr 1.1fr}}
 .order h2{color:#fff;font-size:clamp(28px,4vw,40px)}
-.order .lead{color:#b9c4d6;margin-top:14px;font-size:17px}
-.order-checklist{margin:20px 0 0;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);list-style:none;display:grid;gap:8px;font-size:14.5px;color:#dce4f0}
+.order .lead{color:#d6d3d1;margin-top:14px;font-size:17px}
+.order-checklist{margin:20px 0 0;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);list-style:none;display:grid;gap:8px;font-size:14.5px;color:#ffe3d3}
 .order-checklist b{color:#fff}
 .contact-lines{display:grid;gap:14px;margin-top:22px}
 .contact-lines a{display:flex;gap:13px;align-items:center;text-decoration:none;font-weight:700;font-size:16.5px;padding:14px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.05)}
 .contact-lines a:hover{background:rgba(255,255,255,.1)}
 .contact-lines .ic{width:42px;height:42px;border-radius:11px;background:var(--brand);display:grid;place-items:center;flex:none}
 .contact-lines .ic svg{width:21px;height:21px;color:#fff}
-.contact-lines small{display:block;color:#98a7bd;font-weight:600;font-size:13px}
+.contact-lines small{display:block;color:#a8a29e;font-weight:600;font-size:13px}
 .copy-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
 .copy-btn{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:14.5px;min-height:44px}
 .copy-btn:hover{background:rgba(255,255,255,.1)}
-form{background:#fff;color:#0f1a2e;border-radius:20px;padding:26px}
+form{background:#fff;color:#111111;border-radius:20px;padding:26px}
 @media(prefers-color-scheme:dark){form{background:#f7f8fa}}
 form h3{font-size:21px;margin-bottom:4px}
 form .fsub{color:#475467;font-size:14.5px;margin-bottom:18px}
@@ -230,14 +230,14 @@ form .fsub{color:#475467;font-size:14.5px;margin-bottom:18px}
 .f-grid{display:grid;gap:14px}
 @media(min-width:560px){.f-grid .half{grid-column:span 1}.f-grid{grid-template-columns:1fr 1fr}.f-grid .full{grid-column:1/-1}}
 label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
-input[type=text],input[type=email],select,textarea{width:100%;border:1.5px solid #d0d5dd;border-radius:12px;padding:12px 14px;font:inherit;font-size:15.5px;background:#fff;color:#0f1a2e;min-height:48px}
+input[type=text],input[type=email],select,textarea{width:100%;border:1.5px solid #d0d5dd;border-radius:12px;padding:12px 14px;font:inherit;font-size:15.5px;background:#fff;color:#111111;min-height:48px}
 textarea{min-height:96px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
 .input-err{border-color:#d92d20 !important;background:#fffafa !important}
 .field-err{display:none;color:#b42318;font-size:13px;font-weight:700;margin-top:5px}
 .field-err.show{display:block}
 .form-note{font-size:13px;color:#475467;margin-top:12px}
-.mail-panel{display:none;background:#f2f4f7;border:1.5px solid #0e7a6d;color:#0f1a2e;border-radius:14px;padding:16px;margin-top:16px}
+.mail-panel{display:none;background:#f2f4f7;border:1.5px solid #d63d00;color:#111111;border-radius:14px;padding:16px;margin-top:16px}
 .mail-panel.show{display:block}
 .mail-panel-title{font-weight:800;font-size:15px;color:#0b4f46;margin-bottom:6px}
 .mail-panel-sub{font-size:13.5px;color:#475467;margin-bottom:12px}
@@ -245,11 +245,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);outline-o
 @media(min-width:560px){.mail-actions{grid-template-columns:1fr 1fr}}
 .mail-actions .btn{min-height:46px;padding:10px 14px;font-size:14px;width:100%}
 .mail-actions .btn-full{grid-column:1/-1}
-.mail-btn-dark{background:#0f1a2e;color:#fff;border-color:#0f1a2e}
+.mail-btn-dark{background:#111111;color:#fff;border-color:#111111}
 .mail-btn-dark:hover{background:#1d2d4a}
-.mail-btn-light{background:#fff;color:#0f1a2e;border-color:#d0d5dd}
-.mail-btn-light:hover{border-color:#0f1a2e}
-.mail-copy-status{font-size:13px;font-weight:700;color:#0e7a6d;margin-top:8px;min-height:18px}
+.mail-btn-light{background:#fff;color:#111111;border-color:#d0d5dd}
+.mail-btn-light:hover{border-color:#111111}
+.mail-copy-status{font-size:13px;font-weight:700;color:#d63d00;margin-top:8px;min-height:18px}
 .mail-preview{margin-top:10px;background:#fff;border:1px solid #d0d5dd;border-radius:10px;padding:10px 12px;font-size:12.5px;color:#344054;white-space:pre-wrap;max-height:150px;overflow:auto;line-height:1.45}
 
 footer{padding:34px 0 44px;border-top:1px solid var(--line)}
@@ -689,7 +689,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         </div>
         <div class="copy-row">
           <button class="copy-btn" type="button" id="copyMail">Kopiuj adres e-mail</button>
-          <span id="copyInfo" style="align-self:center;font-weight:700;font-size:14px;color:#7ee2c0"></span>
+          <span id="copyInfo" style="align-self:center;font-weight:700;font-size:14px;color:#ffb38a"></span>
         </div>
       </div>
       <form id="orderForm" novalidate>
